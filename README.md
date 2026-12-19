@@ -2,6 +2,33 @@
 
 本仓库包含两个 Windows 桌面程序的原程序，以及对应的零依赖单文件网页版。
 
+## 最新版下载（按编程语言分类）
+
+下表为本仓库各产品的最新版下载直链。每个发布页都保留了历史版本，点击「发布页」可下载旧版。
+
+### C++（原生 Win32）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 闹钟 C++ v1.0.0 | alarm-cpp-v1.0.0 | [alarm_cpp_v1.0.0.exe](https://github.com/xuanhhx/alarms-clock-web/releases/download/alarm-cpp-v1.0.0/alarm_cpp_v1.0.0.exe) | [releases](https://github.com/xuanhhx/alarms-clock-web/releases) |
+| 生辰钟 C++ v1.0.0 | ageclock-cpp-v1.0.0 | [ageclock_cpp_v1.0.0.exe](https://github.com/xuanhhx/alarms-clock-web/releases/download/ageclock-cpp-v1.0.0/ageclock_cpp_v1.0.0.exe) | [releases](https://github.com/xuanhhx/alarms-clock-web/releases) |
+
+### Python（PyInstaller 单文件）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 闹钟 v2.1.0 | alarm-v2.1.0 | [alarm_v2.1.0.exe](https://github.com/xuanhhx/alarms-clock-web/releases/download/alarm-v2.1.0/alarm_v2.1.0.exe) | [releases](https://github.com/xuanhhx/alarms-clock-web/releases) |
+| 生辰钟 v1.1.0 | ageclock-v1.1.0 | [ageclock_v1.1.0_final.exe](https://github.com/xuanhhx/alarms-clock-web/releases/download/ageclock-v1.1.0/ageclock_v1.1.0_final.exe) | [releases](https://github.com/xuanhhx/alarms-clock-web/releases) |
+
+### Web（单文件 HTML）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 闹钟网页版 v2.0.0 | alarm-v2.0.0 | [alarm_v2_web.html](https://github.com/xuanhhx/alarms-clock-web/releases/download/alarm-v2.0.0/alarm_v2_web.html) | [releases](https://github.com/xuanhhx/alarms-clock-web/releases) |
+| 生辰钟网页版 v1.1.0 | ageclock-v1.1.0 | [ageclock_web.html](https://github.com/xuanhhx/alarms-clock-web/releases/download/ageclock-v1.1.0/ageclock_web.html) | [releases](https://github.com/xuanhhx/alarms-clock-web/releases) |
+
+> 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
+
 ## 文件说明
 
 | 文件 | 说明 |
